@@ -34,3 +34,19 @@
 .lab-footer-heading { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: #111; }
 .lab-footer a { text-decoration: underline; text-underline-offset: 2px; }
 .lab-footer a:hover { opacity: 0.7; }
+
+/* ---- Footer stays white, full width, in both light and dark mode ---- */
+/* (the funders image has a white background, so the footer stays white) */
+body > footer, footer.container, .page-footer, #site-footer {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  background-color: #ffffff !important;
+  color: #222222 !important;
+}
+footer.container { padding-top: 1rem; padding-bottom: 1rem; }
+.lab-footer, .lab-footer *, footer .powered-by, footer .powered-by * { color: #222222 !important; }
+.lab-footer-heading { color: #111111 !important; }
+
+/* ---- Logo in dark mode: flip black text to white so it stays readable ---- */
+.dark .navbar-brand img { filter: invert(1) hue-rotate(180deg); }

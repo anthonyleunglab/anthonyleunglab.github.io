@@ -27,11 +27,6 @@ sections:
           .max-w-prose, .prose { 
             max-width: 1200px !important; 
           }
-          /* Force footer background white and dark text */
-          footer, .site-footer {
-            background-color: #ffffff !important;
-            color: #222222 !important;
-          }
         </style>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 w-full">
