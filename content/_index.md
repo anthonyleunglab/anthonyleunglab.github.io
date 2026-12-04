@@ -3,20 +3,24 @@ type: landing
 sections:
   - block: hero
     content:
-      title: 'PAR condensates<br>RNA regulation<br>RNA virus<br>PAR technology'
-      cta:
+      title: 'Leung Lab'
+      text: 'PAR condensates · RNA regulation · RNA viruses · PAR technology'
+      primary_action:
+        text: See our research
         url: /research/
-        label: See our research
     design:
+      no_padding: true
+      spacing:
+        padding: ['6rem', '0', '6rem', '0']
       background:
         image:
           filename: hero.jpg
-        text_color: light
-        brightness: 0.5
-      css_style: "position: relative;"
-      css_class: "after:content-[''] after:absolute after:inset-0 after:bg-black/30"
-      spacing:
-        padding: ['0', '0', '0', '0']
+          size: cover
+          position: center 35%
+          parallax: false
+          filters:
+            brightness: 0.55
+        text_color_light: true
 
   - block: markdown
     content:
@@ -71,11 +75,8 @@ sections:
 
         <div class="lg:col-span-1">
         <h2 class="text-xl font-bold mb-4">LinkedIn Feed</h2>
-        <div style="max-height: 600px; overflow-y: hidden; border-radius: 8px; border: 1px solid #e5e7eb;">
-          <script type="text/javascript" src="https://www.juicer.io/embed/anthony-k-l-leung/embed-code.js" async defer></script>
-          <noscript>
-            <iframe src="https://www.juicer.io/api/feeds/anthony-k-l-leung/iframe?per=3" frameborder="0" height="600" width="100%" title="LinkedIn Feed"></iframe>
-          </noscript>
+        <div style="max-height: 600px; overflow-y: auto; border-radius: 8px; border: 1px solid #e5e7eb;">
+          <!-- PASTE YOUR LINKEDIN WIDGET OR POST EMBED CODE ON THE LINE BELOW, replacing this comment -->
         </div>
         <div style="text-align: center; margin-top: 16px;">
           <a href="https://www.linkedin.com/company/anthony-k-l-leung/" target="_blank" rel="noopener" style="display: inline-block; padding: 10px 20px; background-color: #0077b5; color: #ffffff; font-weight: 600; font-size: 14px; border-radius: 6px; text-decoration: none;">Follow us on LinkedIn</a>
