@@ -1,0 +1,48 @@
+{{/*
+  Leung Lab footer: "Find us" | "Funders" | "Follow"
+  Edit the address, phone, email and links below.
+  The funders picture is assets/media/updated_funders.jpg — replace that file to update it.
+*/}}
+{{ $funders := resources.Get "media/updated_funders.jpg" }}
+<footer aria-labelledby="footer-heading" class="lab-footer">
+  <span id="footer-heading" class="sr-only">Footer</span>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-16">
+    <div class="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8 items-start">
+
+      <div class="md:col-span-3">
+        <h3 class="lab-footer-heading">Find us</h3>
+        <p class="text-sm leading-6">
+          615 N. Wolfe Street, E8647<br>
+          Baltimore, MD 21205, USA
+        </p>
+        <p class="mt-4 text-sm leading-6">
+          Phone: <a href="tel:+14105028939">410-502-8939</a><br>
+          Email: <a href="mailto:info@leunglab.org">info@leunglab.org</a>
+        </p>
+      </div>
+
+      <div class="md:col-span-7">
+        <h3 class="lab-footer-heading">Funders</h3>
+        {{ with $funders }}
+          {{ $img := .Resize "1400x webp q85" }}
+          <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}"
+               alt="Our funders"
+               loading="lazy" style="width: 100%; max-width: 560px; height: auto;">
+        {{ end }}
+      </div>
+
+      <div class="md:col-span-2">
+        <h3 class="lab-footer-heading">Follow</h3>
+        <ul class="text-sm leading-7">
+          <li><a href="https://www.linkedin.com/company/anthony-k-l-leung/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://facebook.com/LeungLab" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://twitter.com/Leunglab" target="_blank" rel="noopener">Twitter / X</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+  <div class="mx-auto max-w-7xl px-4 pb-6 sm:px-6 lg:px-16">
+    <span class="text-xs text-gray-500">{{ partial "site_footer_license" . }}</span>
+  </div>
+</footer>

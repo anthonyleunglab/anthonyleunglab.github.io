@@ -45,8 +45,8 @@ hugoblox:
     enable: true
     block: navbar
     sticky: true
-    show_logo: false
-    show_title: true
+    show_logo: true
+    show_title: false
     title: ""
     align: center
     search: true
@@ -58,14 +58,8 @@ hugoblox:
       text: ""
       url: ""
   footer:
-    style: columns
-    show_logo: true
-    show_title: true
-    show_tagline: true
-    title: ""
-    language_switcher: true
-    show_social: true
-    text: "<div style=\"margin-top:24px;display:flex;justify-content:center;\"><img src='/media/updated_funders.jpg' alt='Funders' style=\"max-width:320px;width:100%;height:auto;\"></div>"
+    style: lab
+    language_switcher: false
   copyright:
     notice: "© {year} {name}."
     license:

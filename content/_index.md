@@ -3,15 +3,11 @@ type: landing
 sections:
   - block: hero
     content:
-      title: 'Leung Lab'
-      text: 'PAR condensates · RNA regulation · RNA viruses · PAR technology'
-      primary_action:
-        text: See our research
-        url: /research/
+      title: '<span class="hero-topics"><a href="/research/par-condensates/">PAR condensates</a><a href="/research/rna-virus/">RNA virus</a><a href="/research/rna-regulation/">RNA regulation</a><a href="/research/par-technology/">PAR technology</a></span>'
     design:
       no_padding: true
       spacing:
-        padding: ['6rem', '0', '6rem', '0']
+        padding: ['5rem', '0', '5rem', '0']
       background:
         image:
           filename: hero.jpg
@@ -19,7 +15,7 @@ sections:
           position: center 35%
           parallax: false
           filters:
-            brightness: 0.55
+            brightness: 0.6
         text_color_light: true
 
   - block: markdown
@@ -76,7 +72,7 @@ sections:
         <div class="lg:col-span-1">
         <h2 class="text-xl font-bold mb-4">LinkedIn Feed</h2>
         <div style="max-height: 600px; overflow-y: auto; border-radius: 8px; border: 1px solid #e5e7eb;">
-          <!-- PASTE YOUR LINKEDIN WIDGET OR POST EMBED CODE ON THE LINE BELOW, replacing this comment -->
+          <div class="sk-ww-linkedin-profile-post" data-embed-id="25733671"></div><script src="https://widgets.sociablekit.com/linkedin-profile-posts/widget.js" defer></script>
         </div>
         <div style="text-align: center; margin-top: 16px;">
           <a href="https://www.linkedin.com/company/anthony-k-l-leung/" target="_blank" rel="noopener" style="display: inline-block; padding: 10px 20px; background-color: #0077b5; color: #ffffff; font-weight: 600; font-size: 14px; border-radius: 6px; text-decoration: none;">Follow us on LinkedIn</a>
