@@ -1,0 +1,645 @@
+# ==========================================================
+# Leung Lab publications — this file is the whole Publications page.
+#
+# TO ADD A NEW PAPER: copy an existing entry (from "- authors:" down to its last line),
+# paste it at the TOP of the right year, and change the text.
+#   authors:   the author list
+#   title:     the paper title
+#   journal:   journal, date, volume, pages (and any preprint note)
+#   abstract:  link for [Abstract]   (delete the line if there is none)
+#   pdf:       link for [PDF]        (delete the line if there is none)
+#   highlight: optional bold one-line summary shown in a box above the paper
+# Keep the quotation marks around the text. Keep the spaces at the start of each line.
+#
+# TO START A NEW YEAR: copy a "- heading:" block and put it at the top of "groups:".
+# ==========================================================
+
+groups:
+
+  - heading: "2025"
+    papers:
+      - authors: "Jayabalan AK, Bhambhani K, Leung AKL."
+        title: "PARP10 is Critical for Stress Granule Initiation."
+        journal: "bioRxiv 2023.10.13.562236; Life Science Alliance 2025 Oct 9, 8(12): e202403026."
+        abstract: "https://www.life-science-alliance.org/content/8/12/e202403026"
+        pdf: "https://www.life-science-alliance.org/content/lsa/8/12/e202403026.full.pdf"
+
+      - authors: "Liu H, Cai Y, Shi L, Pillai M, Das N, Tarbox HE, … Leung AKL."
+        title: "Transient Poly(ADP-Ribose) Triggers FUS Condensation Hysteresis via a Prion-Like Mechanism."
+        journal: "bioRxiv 2025.07.03.659157, posted July 5, 2025."
+        abstract: "https://www.biorxiv.org/content/10.1101/2025.07.03.659157v1"
+        pdf: "https://www.biorxiv.org/content/10.1101/2025.07.03.659157v1.full.pdf"
+
+      - authors: "David MS, Zhu Z, McDonald MR, Badiee M, Mortimer IP, Leung AKL, Culotta VC."
+        title: "Crosstalk between iron and flavins in the opportunistic fungal pathogen Candida albicans."
+        journal: "J Biol Chem. 2025 Jul;301(7):110396."
+        abstract: "https://www.sciencedirect.com/science/article/pii/S002192582502246X"
+
+      - authors: "Zimmerlin L, Angarita A, Park TS, Evans-Moses R, Thomas J, Yan S, … Leung AKL, Zambidis ET."
+        title: "Proteogenomic Reprogramming to a Functional Human Totipotent Stem Cell State via a PARP-DUX4 Regulatory Axis."
+        journal: "bioRxiv 2024 Jun 15; Cell Rep. 2025 May 27;44(5):115671."
+        abstract: "https://www.sciencedirect.com/science/article/pii/S2211124725004425"
+
+      - authors: "Raja R, Biswas B, Abraham R, Liu H, Chang CY, Vu H, Leung AKL."
+        title: "Interferon-Induced PARP14-Mediated ADP-Ribosylation in p62 Bodies Requires an Active Ubiquitin-Proteasome System."
+        journal: "bioRxiv 2024 May 24; EMBO J (2025) 44: 2741–2773."
+        abstract: "https://www.embopress.org/doi/full/10.1038/s44318-025-00421-4"
+        pdf: "https://www.embopress.org/doi/epdf/10.1038/s44318-025-00421-4"
+
+      - authors: "Sarkar S, Li F, You Y, Elliott EC, Zemaitis KJ, Kim H, … Leung AKL, … Nakayasu ES."
+        title: "Insulin post-transcriptional regulation via PARP12-mediated ADP-ribosylation."
+        journal: "Res Sq [Preprint]. 2025 May 21: rs.3.rs-6473437."
+        abstract: "https://www.researchsquare.com/article/rs-6473437/v1"
+        pdf: "https://www.researchsquare.com/article/rs-6473437/v1.pdf"
+
+      - authors: "Uribe IR, Zahn E, Searfoss R, Kim HB, Dasovich M, Voorneveld J, … Leung AKL."
+        title: "dELTA-MS: A Mass Spectrometry-Based Proteomics Approach for Identifying ADP-Ribosylation Sites and Forms."
+        journal: "J Proteome Res. 2025; 24(4): 1791–1803."
+        abstract: "https://pubs.acs.org/doi/10.1021/acs.jproteome.4c00890"
+        pdf: "https://pubs.acs.org/doi/pdf/10.1021/acs.jproteome.4c00890"
+
+      - authors: "Liu H, Pillai M, Leung AKL."
+        title: "PARPs and ADP-ribosylation-mediated biomolecular condensates: determinants, dynamics, and disease implications."
+        journal: "Trends Biochem Sci. 2025; 50(3): 224–241."
+        abstract: "https://www.sciencedirect.com/science/article/pii/S0968000424003049"
+
+      - authors: "Cheng SJ, Gafaar T, Kuttiyatveetil JRA, Sverzhinsky A, Chen C, Xu M, … Leung AKL."
+        title: "Regulation of stress granule maturation and dynamics by poly(ADP-ribose) interaction with PARP13."
+        journal: "Nat Commun. 2025 Jan 13;16(1):621."
+        abstract: "https://www.nature.com/articles/s41467-024-55666-0"
+        pdf: "https://www.nature.com/articles/s41467-024-55666-0.pdf"
+
+      - authors: "Sun Y, Jenkins LM, El Touny LH, Jo U, Yang X, Maity TK, … Leung AKL, Cheng K, Pommier Y."
+        title: "Flap endonuclease 1 repairs DNA-protein crosslinks via ADP-ribosylation."
+        journal: "bioRxiv 2023 Oct 19; Sci Adv. 2025 Jan 10; 11: eads2919."
+        abstract: "https://www.science.org/doi/10.1126/sciadv.ads2919"
+        pdf: "https://www.science.org/doi/epdf/10.1126/sciadv.ads2919"
+
+
+  - heading: "2024"
+    papers:
+      - authors: "Firsanov D, Zacher M, Tian X, … Leung AKL, … Seluanov A, Gorbunova V."
+        title: "DNA repair and anti-cancer mechanisms in the long-lived bowhead whale."
+        journal: "bioRxiv 2023.05.07.539748; posted 2024 Nov 5."
+        abstract: "https://www.biorxiv.org/content/10.1101/2023.05.07.539748v3"
+        pdf: "https://www.biorxiv.org/content/10.1101/2023.05.07.539748v3.full.pdf"
+
+      - authors: "Sang CC, Moore G, Tereshchenko M, Nosella ML, Zhang H, Alderson TR, … Leung AKL, … Lee HO."
+        title: "PARP1 condensates differentially partition DNA repair proteins and enhance DNA ligation."
+        journal: "bioRxiv 2024 Jan 20; EMBO Rep. 2024; 25: 5635–5666."
+        abstract: "https://www.embopress.org/doi/full/10.1038/s44319-024-00285-5"
+        pdf: "https://www.embopress.org/doi/epdf/10.1038/s44319-024-00285-5"
+
+      - authors: "Zhang Z, Uribe I, Davis KA, McPherson RL, Larson GP, Badiee M, … Leung AKL, Mehle A."
+        title: "Global remodeling of ADP-ribosylation by PARP1 suppresses influenza A virus infection."
+        journal: "bioRxiv 2024.09.19.613696."
+        abstract: "https://www.biorxiv.org/content/10.1101/2024.09.19.613696v1"
+        pdf: "https://www.biorxiv.org/content/10.1101/2024.09.19.613696v1.full.pdf"
+
+      - authors: "Maiuri T, Bazan CB, Harding RJ, Begeja N, Kam TI, Byrne LM, … Leung AKL, Truant R."
+        title: "Poly ADP-Ribose Signaling is Dysregulated in Huntington Disease Patients."
+        journal: "bioRxiv 2022.11.23.517669; PNAS 121(40): e2318098121, Oct 2024."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/39331414/"
+        pdf: "https://www.pnas.org/doi/epdf/10.1073/pnas.2318098121"
+
+      - highlight: "PAR can form distinct types of structure depending on chain length."
+        authors: "Wang T, Coshic K, Badiee M, Aksimentiev A, Pollack L, Leung AKL."
+        title: "Cation-induced intramolecular coil-to-globule transition in poly(ADP-ribose)."
+        journal: "Nat Commun. 2024 Sep 10; 15(1): 7901."
+        abstract: "https://www.nature.com/articles/s41467-024-51972-9"
+        pdf: "https://www.nature.com/articles/s41467-024-51972-9.pdf"
+
+      - authors: "Cheng SJ, Griffin DE, Leung AKL, Abraham R."
+        title: "Decreasing ZAP Poly(ADP-ribose) Binding Enhances Antiviral Activity Against Alphaviruses."
+        journal: "bioRxiv 2024.08.30.610567."
+        abstract: "https://www.biorxiv.org/content/10.1101/2024.08.30.610567v1"
+        pdf: "https://www.biorxiv.org/content/10.1101/2024.08.30.610567v1.full.pdf"
+
+      - authors: "Münzker L, Kimani SW, Fowkes MM, Dong A, Zheng H, Li Y, … Leung AKL, … Böttcher J."
+        title: "A ligand discovery toolbox for the WWE domain family of human E3 ligases."
+        journal: "Commun Biol. 2024 Jul 24."
+        abstract: "https://www.nature.com/articles/s42003-024-06584-w"
+        pdf: "https://www.nature.com/articles/s42003-024-06584-w.pdf"
+
+      - authors: "Busa VF, Ando Y, Aigner S, Yee BA, Yeo GW, Leung AKL."
+        title: "Transcriptome Regulation by PARP13 in Basal and Antiviral States in Human Cells."
+        journal: "bioRxiv 2022.12.19.520435; iScience 27(4), Feb 16, 2024."
+        abstract: "https://www.sciencedirect.com/science/article/pii/S2589004224004723"
+
+
+  - heading: "2023"
+    papers:
+      - authors: "Dasovich M, Leung AKL."
+        title: "Molecular tools unveil distinct waves of ADP-ribosylation during DNA repair."
+        journal: "Cell Rep Methods. 2023 May 22; 3(5): 100484."
+
+      - highlight: "First hint that PAR can form higher-order structures."
+        authors: "Badiee M, Kenet AL, Ganser LR, Paul T, Myong S, Leung AKL."
+        title: "Switch-like compaction of poly(ADP-ribose) upon cation binding."
+        journal: "PNAS 2023 May 1; 120: e2215068120."
+        abstract: "https://www.pnas.org/eprint/GI27K6EHUYNQI2JIVD9J/full"
+        pdf: "https://www.pnas.org/eprint/GI27K6EHUYNQI2JIVD9J/full"
+
+      - authors: "Dasovich M, Leung AKL."
+        title: "PARPs and ADP-ribosylation: Deciphering the complexity with molecular tools."
+        journal: "Mol Cell. 2023 Apr 24."
+        abstract: "https://www.sciencedirect.com/science/article/pii/S1097276523002538"
+
+      - authors: "Jayabalan AK, Griffin DE, Leung AK."
+        title: "Pro-Viral and Anti-Viral Roles of the RNA-Binding Protein G3BP1."
+        journal: "Viruses. 2023 Feb 6; 15(2): 449."
+        abstract: "https://www.mdpi.com/1999-4915/15/2/449"
+        pdf: "https://www.mdpi.com/1999-4915/15/2/449/pdf"
+
+      - authors: "Badiee M, Boutonnet A, Phan D, Leung AKL."
+        title: "Fluorescence-Based Analyses of Poly(ADP-Ribose) Length by Gel Electrophoresis, HPLC, and Capillary Electrophoresis."
+        journal: "In: Poly(ADP-Ribose) Polymerase: Methods and Protocols. Springer US, 2023. pp. 3–21."
+        abstract: "https://link.springer.com/protocol/10.1007/978-1-0716-2891-1_1"
+        pdf: "https://link.springer.com/content/pdf/10.1007/978-1-0716-2891-1.pdf"
+
+
+  - heading: "2022"
+    papers:
+      - authors: "Lee JH, Hussain M, Kim EW, Cheng SJ, Leung AKL, Fakouri NB, Croteau DL, Bohr VA."
+        title: "Mitochondrial PARP1 regulates NAD+-dependent poly ADP-ribosylation of mitochondrial nucleoids."
+        journal: "Exp Mol Med. 2022 Dec 6. doi: 10.1038/s12276-022-00894-x."
+        abstract: "https://www.nature.com/articles/s12276-022-00894-x"
+        pdf: "https://www.nature.com/articles/s12276-022-00894-x"
+
+      - authors: "Kuttiyatveetil JRA, Soufari H, Dasovich M, Uribe IR, Mirhasan M, Cheng SJ, Leung AKL, Pascal JM."
+        title: "Crystal structures and functional analysis of the ZnF5-WWE1-WWE2 region of PARP13/ZAP."
+        journal: "Cell Reports 41(4): 111529. 2022 Oct 25."
+        abstract: "https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01385-7"
+        pdf: "https://www.cell.com/action/showPdf?pii=S2211-1247%2822%2901385-7"
+
+      - authors: "Gao J, Mewborne QT, Girdhar A, Sheth U, Coyne AN, Punathil R, … Leung AKL, et al."
+        title: "Poly(ADP-ribose) promotes toxicity of C9ORF72 arginine-rich dipeptide repeat proteins."
+        journal: "Sci Transl Med. 2022 Sep 14; 14(662): eabq3215."
+        abstract: "https://www.science.org/doi/10.1126/scitranslmed.abq3215"
+        pdf: "https://www.science.org/doi/epdf/10.1126/scitranslmed.abq3215"
+
+      - highlight: "ELTA helps provide the first in vivo evidence of DNA ADP-ribosylation."
+        authors: "LeRoux M, Srikant S, Teodoro GIC, Zhang T, Littlehale ML, Doron S, … Leung AKL, Sorek R, Laub MT."
+        title: "The DarTG toxin-antitoxin system provides phage defence by ADP-ribosylating viral DNA."
+        journal: "Nat Microbiol. 2022 Jun 20."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/35725776/"
+        pdf: "https://www.nature.com/articles/s41564-022-01153-5.pdf"
+
+      - authors: "Sherrill LM, Joya EE, Walker A, Roy A, Alhammad YM, Atobatele M, … Leung AKL, et al."
+        title: "Design, synthesis and evaluation of inhibitors of the SARS-CoV-2 nsp3 macrodomain."
+        journal: "Bioorg Med Chem. 2022 Aug 1; 67: 116788."
+        abstract: "https://www.ncbi.nlm.nih.gov/pubmed/35597097/"
+        pdf: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9093066/pdf/main.pdf"
+
+      - authors: "Roy A, Alhammad YM, McDonald P, Johnson DK, Zhuo J, Wazir S, … Leung AKL, Fehr AR."
+        title: "Discovery of compounds that inhibit SARS-CoV-2 Mac1-ADP-ribose binding by high-throughput screening."
+        journal: "Antiviral Res. 2022 Jul; 203: 105344."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/35598780/"
+
+      - highlight: "PAR is a potent trigger for condensing FUS—a key protein for neurodegenerative diseases ALS/FTLD."
+        authors: "Rhine K, Dasovich M, Yoniles J, Badiee M, Skanchy S, Ganser L, … Leung AKL*, Myong S*."
+        title: "Poly(ADP-ribose) Drive Condensation of FUS via a Transient Interaction."
+        journal: "Mol Cell 82: 1–17, 2022. (*co-corresponding)"
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/35182479/"
+        pdf: "https://www.sciencedirect.com/science/article/pii/S1097276522000612"
+
+      - authors: "Leung AKL, Griffin DE, Bosch J, Fehr AR."
+        title: "The Conserved Macrodomain Is a Potential Therapeutic Target for Coronaviruses and Alphaviruses."
+        journal: "Pathogens. 2022 Jan 14; 11(1): 94."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/35056042/"
+        pdf: "https://www.leunglab.org/s/Leung_Griffin_Bosch_Fehr2022.pdf"
+
+      - authors: "Chen Q, Ma K, Liu X, Chen SH, Li P, Yu Y, Leung AKL, Yu X."
+        title: "Truncated PARP1 mediates ADP-ribosylation of RNA polymerase III for apoptosis."
+        journal: "Cell Discov. 2022 Jan 18; 8(1): 3."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/35039483/"
+        pdf: "https://www.nature.com/articles/s41421-021-00355-1.pdf"
+
+
+  - heading: "2021"
+    papers:
+      - authors: "Dasovich M, Zhuo J, Goodman JA, Thomas A, McPherson RL, Jayabalan AK, Busa VF, Cheng SJ, Murphy BA, Redinger KR, Alhammad YMO, Fehr AR, Tsukamoto T, Slusher BS, Bosch J, Wei H, Leung AKL."
+        title: "High-Throughput Activity Assay for Screening Inhibitors of the SARS-CoV-2 Mac1 Macrodomain."
+        journal: "bioRxiv 2021 Oct 11; ACS Chem Biol. 2021 Dec 14."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/34904435/"
+        pdf: "https://paperpile.com/shared/mQT5Um/download/154c3751-6e51-0afa-9b8e-341d89eaa0b1"
+
+      - authors: "Busa VF, Favorov AV, Fertig E, Leung AKL."
+        title: "Spatial Correlation Statistics Enable Transcriptome-Wide Characterization of RNA Structure Binding."
+        journal: "Cell Rep Methods 1: 100143. (SSRN 2020 Dec 17)"
+        abstract: "https://www.sciencedirect.com/science/article/pii/S2667237521001430"
+        pdf: "https://www.cell.com/cell-reports-methods/pdf/S2667-2375(21)00143-0.pdf"
+
+      - authors: "Lüscher B, Ahel I, Altmeyer M, Ashworth A, Bai P, Chang P, … Leung AKL, et al."
+        title: "ADP-ribosyltransferases, an update on function and nomenclature."
+        journal: "FEBS J. 2021 Jul 29."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/34323016/"
+        pdf: "https://febs.onlinelibrary.wiley.com/doi/epdf/10.1111/febs.16142"
+
+      - authors: "Busa VF, Leung AKL."
+        title: "Thrown for a (stem) loop: How RNA structure impacts circular RNA regulation and function."
+        journal: "Methods. 2021 Mar 2: S1046-2023(21)00064-5."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/33662561/"
+        pdf: "https://paperpile.com/shared/Y1eXpc/download/77eea3a6-d23f-024d-a946-aa020eee6263"
+
+      - highlight: "Chemical probe PARProLink to conduct the first census of poly(ADP-ribose)-binding proteome."
+        authors: "Dasovich M, Beckett MQ, Bailey S, Ong SE, Greenberg MM, Leung AKL."
+        title: "Identifying Poly(ADP-ribose)-Binding Proteins with Photoaffinity-Based Proteomics."
+        journal: "J Am Chem Soc. 2021 Mar 3; 143(8): 3037–3042."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/33596067/"
+        pdf: "https://paperpile.com/shared/g2qHTy/download/60e034dc-08b3-0c18-9ad8-3d5a33ff4dab"
+
+      - highlight: "Virus disrupts stress granules by removing ADP-ribosylation."
+        authors: "Jayabalan AK, Adivarahan S, Koppula A, Abraham R, Batish M, Zenklusen D, Griffin DE, Leung AKL."
+        title: "Stress granule formation, disassembly, and composition are regulated by alphavirus ADP-ribosylhydrolase activity."
+        journal: "PNAS 2021 Feb 9; 118(6): e2021719118."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/33547245/"
+        pdf: "https://paperpile.com/shared/v1Me3L/download/564bf9b8-0fdb-0e4a-be96-690ce3213db4"
+
+      - authors: "Hammond RG, Schormann N, McPherson RL, Leung AKL, Deivanayagam CCS, Johnson MA."
+        title: "ADP-ribose and analogues bound to the deMARylating macrodomain from the bat coronavirus HKU4."
+        journal: "PNAS 2021 Jan 12; 118(2): e2004500118."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/33397718/"
+        pdf: "https://paperpile.com/shared/EyubDp/download/3fb34b4e-8a85-0f68-8b5b-e43e7ceed840"
+
+      - authors: "Ayyappan V, Wat R, Barber C, Vivelo CA, Gauch K, Visanpattanasin P, Cook G, Sazeides C, Leung AKL."
+        title: "ADPriboDB 2.0: an updated database of ADP-ribosylated proteins."
+        journal: "Nucleic Acids Res. 2021 Jan 8; 49(D1): D261–D265."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/33137182/"
+        pdf: "https://paperpile.com/shared/FKIefI/download/7d678407-7090-0fe1-bbc4-01597fdade5d"
+
+
+  - heading: "2020"
+    papers:
+      - highlight: "PAR code hypothesis proposed."
+        authors: "Leung AKL."
+        title: "Poly(ADP-ribose): A Dynamic Trigger for Biomolecular Condensate Formation."
+        journal: "Trends Cell Biol. 2020 May; 30(5): 370–383."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/32302549/"
+        pdf: "https://paperpile.com/shared/M0GrlL/download/336fad12-995f-0bf5-b388-7469ce45a43a"
+
+      - authors: "Abraham R, McPherson RL, Dasovich M, Badiee M, Leung AKL*, Griffin DE*."
+        title: "Both ADP-Ribosyl-Binding and Hydrolase Activities of the Alphavirus nsP3 Macrodomain Affect Neurovirulence in Mice."
+        journal: "mBio. 2020 Feb 11; 11(1): e03253-19. (*co-corresponding)"
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/32047134/"
+        pdf: "https://paperpile.com/shared/KfikCs/download/06f64cb3-5cbb-0588-905f-81a6de9bf594"
+
+      - highlight: "Discovery of an RNA decay pathway that detects base-pairing density."
+        authors: "Fischer JW, Busa VF, Shao Y, Leung AKL."
+        title: "Structure-Mediated RNA Decay by UPF1 and G3BP1."
+        journal: "Mol Cell. 2020 Apr 2; 78(1): 70–84.e6."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/32017897/"
+        pdf: "https://paperpile.com/shared/GRpb1Z/download/c62d7eae-2f27-0a07-b618-5db9cc9223f1"
+
+      - authors: "McPherson RL, Ong SE, Leung AKL."
+        title: "Ion-Pairing with Triethylammonium Acetate Improves Solid-Phase Extraction of ADP-Ribosylated Peptides."
+        journal: "J Proteome Res. 2020 Feb 7; 19(2): 984–990."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/31859514/"
+        pdf: "https://paperpile.com/shared/CGv5wi/download/405a16c5-abc0-0067-be14-416d63de16bf"
+
+
+  - heading: "2019"
+    papers:
+      - authors: "Dasovich M, Leung AKL."
+        title: "A Nucleolar PARtnership Expands PARP Roles in RNA Biology and the Clinical Potential of PARP Inhibitors."
+        journal: "Mol Cell. 2019 Sep 19; 75(6): 1089–1091."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/31539506/"
+        pdf: "https://paperpile.com/shared/8qaOKd/download/54fe99be-95b7-0444-bc57-a8cc23706f35"
+
+      - authors: "Park Y, Chui MH, Suryo Rahmanto Y, Yu ZC, Shamanna RA, Bellani MA, … Leung AKL, et al."
+        title: "Loss of ARID1A in Tumor Cells Renders Selective Vulnerability to Combined Ionizing Radiation and PARP Inhibitor Therapy."
+        journal: "Clin Cancer Res. 2019 Sep 15; 25(18): 5584–5594."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/31196855/"
+        pdf: "https://paperpile.com/shared/iHEWfh/download/7409d70c-ed5b-0810-8949-951d67329662"
+
+      - authors: "Vivelo CA, Ayyappan V, Leung AKL."
+        title: "Poly(ADP-ribose)-dependent ubiquitination and its clinical implications."
+        journal: "Biochem Pharmacol. 2019 Sep; 167: 3–12."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/31077644/"
+        pdf: "https://paperpile.com/shared/FTdkvX/download/32fbbc8a-a0b0-0199-86e5-a888df3542c6"
+
+      - authors: "Kalesh K, Lukauskas S, Borg AJ, Snijders AP, Ayyappan V, Leung AKL, Haskard DO, DiMaggio PA."
+        title: "An Integrated Chemical Proteomics Approach for Quantitative Profiling of Intracellular ADP-Ribosylation."
+        journal: "Sci Rep. 2019 Apr 30; 9(1): 6655."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/31040352/"
+        pdf: "https://paperpile.com/shared/DBJnQ4/download/51312904-3b86-0d71-80e0-b10f621e9918"
+
+      - authors: "Thirawatananond P, McPherson RL, Malhi J, Nathan S, Lambrecht MJ, Brichacek M, Hergenrother PJ, Leung AKL*, Gabelli SB*."
+        title: "Structural analyses of NudT16-ADP-ribose complexes direct rational design of mutants with improved processing of poly(ADP-ribosyl)ated proteins."
+        journal: "Sci Rep. 2019 Apr 11; 9(1): 5940."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/30976021/"
+        pdf: "https://paperpile.com/shared/gpQ5wp/download/b153b907-289b-0814-97ff-e860dadf9f07"
+
+      - highlight: "First enzymatic tool ELTA to label protein-conjugated and free ADP-ribose."
+        authors: "Ando Y, Elkayam E, McPherson RL, Dasovich M, Cheng SJ, Voorneveld J, Filippov DV, Ong SE, Joshua-Tor L, Leung AKL."
+        title: "ELTA: Enzymatic Labeling of Terminal ADP-Ribose."
+        journal: "Mol Cell. 2019 Feb 21; 73(4): 845–856.e5."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/30712989/"
+        pdf: "https://paperpile.com/shared/YRw5YH/download/494af025-8edb-0b2e-80ea-25f17e36c08e"
+
+
+  - heading: "2018"
+    papers:
+      - authors: "Abraham R, Hauer D, McPherson RL, Utt A, Kirby IT, Cohen MS, Merits A, Leung AKL, Griffin DE."
+        title: "ADP-ribosyl-binding and hydrolase activities of the alphavirus nsP3 macrodomain are critical for initiation of virus replication."
+        journal: "PNAS 2018 Oct 30; 115(44): E10457–E10466."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/30322911/"
+        pdf: "https://paperpile.com/shared/kJkefh/download/346b03c7-dfab-0669-863c-0ea7d949a8f2"
+
+      - authors: "Leung AKL, McPherson RL, Griffin DE."
+        title: "Macrodomain ADP-ribosylhydrolase and the pathogenesis of infectious diseases."
+        journal: "PLoS Pathog. 2018 Mar 22; 14(3): e1006864."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/29566066/"
+        pdf: "https://paperpile.com/shared/MuDDCT/download/afe32a31-e096-0fe3-ac0f-e291559ec222"
+
+      - authors: "Zhang T, Wu YC, Mullane P, Ji YJ, Liu H, He L, … Leung AKL, Wang J."
+        title: "FUS Regulates Activity of MicroRNA-Mediated Gene Silencing."
+        journal: "Mol Cell. 2018 Mar 1; 69(5): 787–801.e8."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/29499134/"
+        pdf: "https://paperpile.com/shared/XXvQAp/download/4071e51e-8c2e-0903-bfb8-a0866fae5967"
+
+      - authors: "Abraham R, McPherson RL, Sreekumar E, Leung AKL, Griffin DE."
+        title: "Preparation of Recombinant Alphaviruses for Functional Studies of ADP-Ribosylation."
+        journal: "Methods Mol Biol. 2018; 1813: 297–316."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/30097877/"
+        pdf: "https://paperpile.com/shared/qPoIyH/download/967af060-8ab0-02ed-b011-3d879bd1f7f6"
+
+      - authors: "McPherson RL, Ong SE, Leung AKL."
+        title: "Quantitative Determination of MAR Hydrolase Residue Specificity In Vitro by Tandem Mass Spectrometry."
+        journal: "Methods Mol Biol. 2018; 1813: 271–283."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/30097875/"
+        pdf: "https://paperpile.com/shared/XiHcaI/download/b5943dea-7165-0f19-a14a-698d2944218a"
+
+
+  - heading: "2017"
+    papers:
+      - authors: "Leung AKL."
+        title: "PARPs."
+        journal: "Curr Biol. 2017 Dec 4; 27(23): R1256–R1258."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/29207261/"
+        pdf: "https://paperpile.com/shared/JwWroe/download/d0e20c7c-e90d-03e8-b940-82116c9e1a6b"
+
+      - authors: "Leung AK."
+        title: "SERious Surprises for ADP-Ribosylation Specificity: HPF1 Switches PARP1 Specificity to Ser Residues."
+        journal: "Mol Cell. 2017 Mar 2; 65(5): 777–778."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28257697/"
+        pdf: "https://paperpile.com/shared/pxugfU/download/cc1746f5-3ae7-037b-b479-c5f2732323e0"
+
+      - authors: "Das S, Kohr M, Dunkerly-Eyring B, Lee DI, Bedja D, Kent OA, Leung AK, Henao-Mejia J, Flavell RA, Steenbergen C."
+        title: "Divergent Effects of miR-181 Family Members on Myocardial Function Through Protective Cytosolic and Detrimental Mitochondrial microRNA Targets."
+        journal: "J Am Heart Assoc. 2017 Feb 27; 6(3): e004694."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28242633/"
+        pdf: "https://paperpile.com/shared/SUIIgv/download/e32647ad-41b1-06b1-bb7c-00e43545bca6"
+
+      - highlight: "Viral enzyme to remove ADP-ribosylation is critical for viral replication and virulence."
+        authors: "McPherson RL, Abraham R, Sreekumar E, Ong SE, Cheng SJ, Baxter VK, Kistemaker HA, Filippov DV, Griffin DE, Leung AK."
+        title: "ADP-ribosylhydrolase activity of Chikungunya virus macrodomain is critical for virus replication and virulence."
+        journal: "PNAS 2017 Feb 14; 114(7): 1666–1671."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28143925/"
+        pdf: "https://paperpile.com/shared/hZLO2g/download/fa5ad1bc-34a6-0a82-8d75-644e406e121d"
+
+      - authors: "Fischer JW, Leung AK."
+        title: "CircRNAs: a regulator of cellular stress."
+        journal: "Crit Rev Biochem Mol Biol. 2017 Apr; 52(2): 220–233."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28095716/"
+        pdf: "https://paperpile.com/shared/Ebmsbc/download/4e29b4a9-296c-09f6-ab76-b58eaf17fef9"
+
+      - authors: "Daniels CM, Ong SE, Leung AKL."
+        title: "ADP-Ribosylated Peptide Enrichment and Site Identification: The Phosphodiesterase-Based Method."
+        journal: "Methods Mol Biol. 2017; 1608: 79–93."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28695505/"
+        pdf: "https://paperpile.com/shared/wRH3s4/download/0942e8c2-6e0d-01c0-9fce-7c69142f3c3f"
+
+
+  - heading: "2016"
+    papers:
+      - highlight: "Established the first database of ADP-ribosylation."
+        authors: "Vivelo CA, Wat R, Agrawal C, Tee HY, Leung AK."
+        title: "ADPriboDB: The database of ADP-ribosylated proteins."
+        journal: "Nucleic Acids Res. 2016 Jan 4; 45(D1): D204–D209."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/28100694/"
+        pdf: "https://paperpile.com/shared/YBfTW8/download/2e4e5af0-d128-0f4a-901e-9fc2c99c55ae"
+
+      - authors: "Palazzo L, Daniels CM, Nettleship JE, Rahman N, McPherson RL, Ong SE, Kato K, Nureki O, Leung AK*, Ahel I*."
+        title: "ENPP1 processes protein ADP-ribosylation in vitro."
+        journal: "FEBS J. 2016 Sep; 283(18): 3371–88."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/27406238/"
+        pdf: "https://paperpile.com/shared/dVLdjA/download/52f19d99-29b4-09e5-b8eb-6fa7f1c6d2b8"
+
+      - authors: "Hwang T, Park CK, Leung AK, Gao Y, Hyde TM, Kleinman JE, … Weinberger DR."
+        title: "Dynamic regulation of RNA editing in human brain development and disease."
+        journal: "Nat Neurosci. 2016 Aug; 19(8): 1093–9."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/27348216/"
+        pdf: "https://paperpile.com/app/p/b770b863-91d7-079e-9295-723af498bdbe"
+
+      - authors: "McPherson RL, Leung AKL."
+        title: "ADPr-ChAP: Mapping ADP-Ribosylation onto the Genome."
+        journal: "Mol Cell. 2016 Feb 4; 61(3): 327–328."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/26849191/"
+        pdf: "https://paperpile.com/shared/db2reP/download/cbc91299-72ec-0581-ad55-f062776e7d64"
+
+      - authors: "Fan AC, Leung AK."
+        title: "RNA Granules and Diseases: A Case Study of Stress Granules in ALS and FTLD."
+        journal: "Adv Exp Med Biol. 2016; 907: 263–96."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/27256390/"
+        pdf: "https://paperpile.com/shared/7oP3pD/download/ad38256a-40ee-08a8-82d6-56374e65f3da"
+
+
+  - heading: "2015"
+    papers:
+      - authors: "Daniels CM, Thirawatananond P, Ong SE, Gabelli SB, Leung AK."
+        title: "Nudix hydrolases degrade protein-conjugated ADP-ribose."
+        journal: "Sci Rep. 2015 Dec 16; 5: 18271."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/26669448/"
+        pdf: "https://paperpile.com/shared/3ZMLt2/download/87803fc0-d84d-06fe-b8b0-829fe5053748"
+
+      - authors: "Leung AKL."
+        title: "The Whereabouts of microRNA Actions: Cytoplasm and Beyond."
+        journal: "Trends Cell Biol. 2015 Oct; 25(10): 601–610."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/26410406/"
+        pdf: "https://paperpile.com/shared/nlTAPr/download/93ab1db3-5ba3-0344-8d09-b9e8f3eaea96"
+
+      - highlight: "Perspectives on the future of ADP-ribosylation Proteomics."
+        authors: "Daniels CM, Ong SE, Leung AK."
+        title: "The Promise of Proteomics for the Study of ADP-Ribosylation."
+        journal: "Mol Cell. 2015 Jun 18; 58(6): 911–24."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/26091340/"
+        pdf: "https://paperpile.com/shared/boV2hd/download/a76f5512-7aff-0a6d-b088-fed4d0a7d946"
+
+      - authors: "Ando Y, Leung AK."
+        title: "Methods for studying microRNA functions during stress."
+        journal: "Methods Mol Biol. 2015; 1292: 115–28."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/25804752/"
+        pdf: "https://paperpile.com/shared/u3JNy9/download/01af8dca-ac5c-00bd-ad9b-ea9f0e4c0928"
+
+      - authors: "Vivelo CA, Leung AK."
+        title: "Proteomics approaches to identify mono-(ADP-ribosyl)ated and poly(ADP-ribosyl)ated proteins."
+        journal: "Proteomics. 2015 Jan; 15(2-3): 203–17."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/25263235/"
+        pdf: "https://paperpile.com/shared/1u6nRX/download/914d0ac1-5bee-0035-b596-e680171107d5"
+
+
+  - heading: "2014–2012"
+    papers:
+      - highlight: "Developed one of the first proteomics approaches to identify ADP-ribosylated sites."
+        authors: "Daniels CM, Ong SE, Leung AK."
+        title: "Phosphoproteomic approach to characterize protein mono- and poly(ADP-ribosyl)ation sites from cells."
+        journal: "J Proteome Res. 2014 Aug 1; 13(8): 3510–22."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/24920161/"
+        pdf: "https://paperpile.com/shared/YdrepM/download/32c39485-007c-075f-a247-a1dcd1b7f865"
+
+      - highlight: "Perspectives on ADP-ribosylation in biomolecular condensate formation."
+        authors: "Leung AK."
+        title: "Poly(ADP-ribose): an organizer of cellular architecture."
+        journal: "J Cell Biol. 2014 Jun 9; 205(5): 613–9."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/24914234/"
+        pdf: "https://paperpile.com/shared/GZwsKE/download/ba12420b-8546-02f3-8e82-a0231ff4cbfa"
+
+      - authors: "Ando Y, Leung AK."
+        title: "Does an emergency visit to the ER make microRNAs stronger during stress?"
+        journal: "Mol Cell. 2013 Oct 10; 52(1): 1–3."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/24119397/"
+        pdf: "https://paperpile.com/shared/FGDbnk/download/01be2431-4998-0fcb-a2b3-3c9625eef963"
+
+      - authors: "Leung AK, Sharp PA."
+        title: "Quantifying Argonaute proteins in and out of GW/P-bodies: implications in microRNA activities."
+        journal: "Adv Exp Med Biol. 2013; 768: 165–82."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/23224970/"
+        pdf: "https://paperpile.com/shared/UmsM2K/download/0d119496-227f-02d6-bde3-de74981f7c39"
+
+      - authors: "Leung A, Todorova T, Ando Y, Chang P."
+        title: "Poly(ADP-ribose) regulates post-transcriptional gene regulation in the cytoplasm."
+        journal: "RNA Biol. 2012 May; 9(5): 542–8."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/22531498/"
+        pdf: "https://paperpile.com/shared/hU08nP/download/6c659ce5-a883-0b1e-8068-c7dcd9402795"
+
+
+  - heading: "Pre-Hopkins"
+    subtitle: "Postdoctoral training with Nobel laureate Dr. Phillip A. Sharp (2004–2011) and Dr. Paul Chang (2010–2011)"
+    papers:
+      - highlight: "Discovery of poly(ADP-ribose), its enzymes and substrates are enriched in stress granules."
+        authors: "Leung AK, Vyas S, Rood JE, Bhutkar A, Sharp PA, Chang P."
+        title: "Poly(ADP-ribose) regulates stress responses and microRNA activity in the cytoplasm."
+        journal: "Mol Cell. 2011 May 20; 42(4): 489–99."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/21596313/"
+        pdf: "https://paperpile.com/shared/lcCDwh/download/6fc4c09a-1c5f-0ccb-87a0-5b8b796d750d"
+
+      - authors: "Leung AK, Young AG, Bhutkar A, Zheng GX, Bosson AD, Nielsen CB, Sharp PA."
+        title: "Genome-wide identification of Ago2 binding sites from mouse embryonic stem cells with and without mature microRNAs."
+        journal: "Nat Struct Mol Biol. 2011 Feb; 18(2): 237–44."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/21258322/"
+        pdf: "https://paperpile.com/shared/Oo4wk4/download/95ee67c2-2f4e-0334-b3a2-d1c1a54ab0ec"
+
+      - authors: "Leung AK, Sharp PA."
+        title: "MicroRNA functions in stress responses."
+        journal: "Mol Cell. 2010 Oct 22; 40(2): 205–15."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/20965416/"
+        pdf: "https://paperpile.com/shared/RiSFQ0/download/471f3b48-8bff-0c92-8fc8-753b966341c3"
+
+      - authors: "Singh N, Agrawal A, Leung AK, Sharp PA, Bhatia SN."
+        title: "Effect of nanoparticle conjugation on gene silencing by RNA interference."
+        journal: "J Am Chem Soc. 2010 Jun 23; 132(24): 8241–3."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/20518524/"
+        pdf: "https://paperpile.com/shared/tjVFiE/download/75207186-c2ab-0a73-ab95-88e33edcdf12"
+
+      - authors: "Dafik L, Kalsani V, Leung AK, Kumar K."
+        title: "Fluorinated lipid constructs permit facile passage of molecular cargo into living cells."
+        journal: "J Am Chem Soc. 2009 Sep 2; 131(34): 12091–3."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/19673473/"
+        pdf: "https://paperpile.com/shared/N9gBJe/download/76ecf8d8-35d6-08ca-ac61-4e6954c490c7"
+
+      - authors: "Leung AK, Sharp PA."
+        title: "microRNAs: a safeguard against turmoil?"
+        journal: "Cell. 2007 Aug 24; 130(4): 581–5."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/17719533/"
+        pdf: "https://paperpile.com/shared/UXcuuN/download/5612c454-0003-00c1-92b9-44143875e36f"
+
+      - highlight: "Core microRNA binding Argonaute proteins localize to stress granules."
+        authors: "Leung AK, Calabrese JM, Sharp PA."
+        title: "Quantitative analysis of Argonaute protein reveals microRNA-dependent localization to stress granules."
+        journal: "PNAS 2006 Nov 28; 103(48): 18125–30."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/17116888/"
+        pdf: "https://paperpile.com/shared/Onbb5n/download/7d83d213-ed63-0d68-b399-b53bc1534c78"
+
+      - authors: "Leung AK, Sharp PA."
+        title: "Function and localization of microRNAs in mammalian cells."
+        journal: "Cold Spring Harb Symp Quant Biol. 2006; 71: 29–38."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/17381277/"
+        pdf: "https://paperpile.com/shared/9FpnE2/download/57b2129e-233f-0349-b413-9f64878e02ae"
+
+
+  - heading: ""
+    label: "PhD training with Dr. Angus I. Lamond at the University of Dundee, UK"
+    divider: true
+    papers:
+      - authors: "Leung AK, Trinkle-Mulcahy L, Lam YW, Andersen JS, Mann M, Lamond AI."
+        title: "NOPdb: Nucleolar Proteome Database."
+        journal: "Nucleic Acids Res. 2006 Jan 1; 34(Database issue): D218–20."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/16381850/"
+        pdf: "https://paperpile.com/shared/A96Kjl/download/a2af28b0-49d1-071c-815b-5f20a5a21b28"
+
+      - authors: "Andersen JS, Lam YW, Leung AK, Ong SE, Lyon CE, Lamond AI, Mann M."
+        title: "Nucleolar proteome dynamics."
+        journal: "Nature. 2005 Jan 6; 433(7021): 77–83."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/15635413/"
+        pdf: "https://paperpile.com/shared/c00oE9/download/eaf9e2d4-cf2c-0ee4-bf8b-6474e4d510a4"
+
+      - authors: "Chen D, Dundr M, Wang C, Leung A, Lamond A, Misteli T, Huang S."
+        title: "Condensed mitotic chromatin is accessible to transcription factors and chromatin structural proteins."
+        journal: "J Cell Biol. 2005 Jan 3; 168(1): 41–54."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/15623580/"
+        pdf: "https://paperpile.com/shared/Wcyb6j/download/b26e6232-513b-0f31-9bb3-9f0b34358519"
+
+      - authors: "Leung AK, Gerlich D, Miller G, Lyon C, Lam YW, Lleres D, … Lamond AI."
+        title: "Quantitative kinetic analysis of nucleolar breakdown and reassembly during mitosis in live human cells."
+        journal: "J Cell Biol. 2004 Sep 13; 166(6): 787–800."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/15353547/"
+        pdf: "https://paperpile.com/shared/9HTXXu/download/bfe23de0-70bd-0a49-9555-f49abb346d8f"
+
+      - authors: "Leung AK, Andersen JS, Mann M, Lamond AI."
+        title: "Bioinformatic analysis of the nucleolus."
+        journal: "Biochem J. 2003 Dec 15; 376(Pt 3): 553–69."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/14531731/"
+        pdf: "https://paperpile.com/shared/6uH2cN/download/a786d69d-2d18-0006-8f3f-66158f15ca72"
+
+      - authors: "Leung AK, Lamond AI."
+        title: "The dynamics of the nucleolus."
+        journal: "Crit Rev Eukaryot Gene Expr. 2003; 13(1): 39–54."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/12839096/"
+        pdf: "https://paperpile.com/shared/IpeAlK/download/3284029d-3c91-0831-b58d-3f074348e20e"
+
+      - authors: "Leung AK, Lamond AI."
+        title: "In vivo analysis of NHPX reveals a novel nucleolar localization pathway involving a transient accumulation in splicing speckles."
+        journal: "J Cell Biol. 2002 May 13; 157(4): 615–29."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/12011111/"
+        pdf: "https://paperpile.com/app/p/0ac4e0fc-a02a-091d-87fd-cf0fbb8ccbcc"
+
+      - authors: "Oeffinger M, Leung A, Lamond A, Tollervey D."
+        title: "Yeast Pescadillo is required for multiple activities during 60S ribosomal subunit synthesis."
+        journal: "RNA. 2002 May; 8(5): 626–36."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/12022229/"
+        pdf: "https://paperpile.com/shared/HAriuC/download/4600e3f0-e24b-0c09-98a7-dbca6597be7f"
+
+      - authors: "Fox AH, Lam YW, Leung AK, Lyon CE, Andersen J, Mann M, Lamond AI."
+        title: "Paraspeckles: a novel nuclear domain."
+        journal: "Curr Biol. 2002 Jan 8; 12(1): 13–25."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/11790299/"
+        pdf: "https://paperpile.com/app/p/e5c45922-66ac-0bfe-ab2a-3bf04f3a4f2f"
+
+      - authors: "Andersen JS, Lyon CE, Fox AH, Leung AK, Lam YW, Steen H, Mann M, Lamond AI."
+        title: "Directed proteomic analysis of the human nucleolus."
+        journal: "Curr Biol. 2002 Jan 8; 12(1): 1–11."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/11790298/"
+        pdf: "https://paperpile.com/shared/d7ZAOa/download/aa2d2add-cbff-081b-a390-d76613cca968"
+
+
+  - heading: ""
+    label: "Undergraduate research with Dr. Kurt Drickamer at the University of Oxford, UK"
+    divider: true
+    papers:
+      - authors: "Kolatkar AR, Leung AK, Isecke R, Brossmer R, Drickamer K, Weis WI."
+        title: "Mechanism of N-acetylgalactosamine binding to a C-type animal lectin carbohydrate-recognition domain."
+        journal: "J Biol Chem. 1998 Jul 31; 273(31): 19502–8."
+        abstract: "https://pubmed.ncbi.nlm.nih.gov/9677372/"
+        pdf: "https://paperpile.com/shared/n27dKH/download/5b945625-0737-04c6-a20b-a834e179ffbc"
+

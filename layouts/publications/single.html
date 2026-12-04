@@ -1,0 +1,39 @@
+{{/*
+  Leung Lab Publications page.
+  The papers come from data/publications.yaml — edit that file, not this one.
+*/}}
+{{ define "main" }}
+{{ $banner := "" }}
+{{ with .Params.banner }}{{ $banner = $.Resources.Get . }}{{ end }}
+<article class="pubs-page">
+  {{ with $banner }}
+    {{ $b := .Resize "2000x webp q80" }}
+    <div class="pubs-banner" style="background-image:url('{{ $b.RelPermalink }}')" role="img" aria-label="Publications banner"></div>
+  {{ else }}
+    {{ with .Params.banner }}<div class="pubs-banner pubs-banner-missing">Banner image goes here:&nbsp;<code>{{ . }}</code>&nbsp;(upload it into content/publications/)</div>{{ end }}
+  {{ end }}
+
+  <h1 class="pubs-title">{{ .Params.heading | default .Title }}</h1>
+
+  {{ range hugo.Data.publications.groups }}
+    {{ if .divider }}<hr class="pubs-divider">{{ end }}
+    {{ with .heading }}<h2 class="pubs-year">{{ . }}</h2>{{ end }}
+    {{ with .subtitle }}<p class="pubs-subtitle">{{ . }}</p>{{ end }}
+    {{ with .label }}<p class="pubs-label"><em>{{ . }}</em></p>{{ end }}
+    {{ range .papers }}
+      {{ $links := slice }}
+      {{ with .abstract }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">Abstract</a>` .) }}{{ end }}
+      {{ with .pdf }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">PDF</a>` .) }}{{ end }}
+      {{ $cite := printf `%s %s <em>%s</em>%s` (.authors | htmlEscape) (.title | htmlEscape) (.journal | htmlEscape) (cond (gt (len $links) 0) (printf ` [%s]` (delimit $links "/")) "") }}
+      {{ if .highlight }}
+        <blockquote class="pubs-highlight">
+          <p class="pubs-highlight-title">{{ .highlight }}</p>
+          <p class="pubs-entry">{{ $cite | safeHTML }}</p>
+        </blockquote>
+      {{ else }}
+        <p class="pubs-entry">{{ $cite | safeHTML }}</p>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+</article>
+{{ end }}
