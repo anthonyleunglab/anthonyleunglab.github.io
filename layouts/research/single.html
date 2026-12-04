@@ -1,0 +1,67 @@
+{{/*
+  Leung Lab research topic page.
+  All the words, images and links come from the page's index.md file
+  (content/research/<topic>/index.md). You shouldn't need to edit this file.
+*/}}
+{{ define "main" }}
+{{ $page := . }}
+<article class="research-page">
+  <header class="research-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.question }}<p class="research-question">{{ . }}</p>{{ end }}
+  </header>
+
+  {{ $grid := eq .Params.layout "grid" }}
+  <div class="{{ if $grid }}research-grid{{ else }}research-rows{{ end }}">
+  {{ range $i, $s := .Params.sections }}
+    {{/* Find the picture inside this page's folder */}}
+    {{ $img := "" }}
+    {{ with $s.image }}{{ $img = $page.Resources.Get . }}{{ end }}
+    {{ $style := $s.style | default "text-left" }}
+    {{ if $grid }}{{ $style = "card" }}{{ end }}
+
+    {{ $picture := "" }}
+    {{ if $img }}
+      {{ $src := $img.RelPermalink }}
+      {{ if and (ne $img.MediaType.SubType "gif") (ne $img.MediaType.SubType "svg") }}
+        {{ $src = ($img.Resize "1400x webp q85").RelPermalink }}
+      {{ end }}
+      {{ $picture = printf `<img src="%s" alt="%s" loading="lazy">` $src ($s.image_alt | default $s.heading) }}
+    {{ else if $s.image }}
+      {{ $picture = printf `<div class="research-img-missing">Image goes here:<br><code>%s</code><br><small>Upload it into content/research/%s/</small></div>` $s.image $page.File.ContentBaseName }}
+    {{ end }}
+
+    {{ $textblock := "" }}
+    {{ $refs := "" }}
+    {{ range $s.references }}
+      {{ $links := slice }}
+      {{ with .abstract }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">Abstract</a>` .) }}{{ end }}
+      {{ with .pdf }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">PDF</a>` .) }}{{ end }}
+      {{ $refs = printf `%s<p class="research-ref">%s%s</p>` $refs (.text | markdownify) (cond (gt (len $links) 0) (printf ` [%s]` (delimit $links "/")) "") }}
+    {{ end }}
+    {{ $button := "" }}
+    {{ with $s.learn_more }}{{ $button = printf `<a class="research-button" href="%s" target="_blank" rel="noopener">Learn More</a>` . }}{{ end }}
+
+    {{ if eq $style "card" }}
+      <section class="research-card">
+        <h2>{{ $s.heading }}</h2>
+        {{ with $picture }}<div class="research-card-img">{{ . | safeHTML }}</div>{{ end }}
+        <div class="research-text">{{ $s.text | markdownify }}</div>
+        {{ $refs | safeHTML }}
+        {{ with $button }}<div class="research-button-wrap">{{ . | safeHTML }}</div>{{ end }}
+      </section>
+    {{ else }}
+      <section class="research-row research-{{ $style }}">
+        <div class="research-row-img">{{ $picture | safeHTML }}</div>
+        <div class="research-row-body">
+          <h2>{{ $s.heading }}</h2>
+          <div class="research-text">{{ $s.text | markdownify }}</div>
+          {{ $refs | safeHTML }}
+          {{ $button | safeHTML }}
+        </div>
+      </section>
+    {{ end }}
+  {{ end }}
+  </div>
+</article>
+{{ end }}

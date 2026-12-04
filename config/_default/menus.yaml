@@ -7,9 +7,26 @@ main:
   - name: Home
     url: /
     weight: 10
+  # "Research" has no url, so it isn't clickable — hovering over it opens the dropdown below.
   - name: Research
-    url: /research/
+    identifier: research
     weight: 20
+  - name: PAR condensates
+    parent: research
+    url: /research/par-condensates/
+    weight: 1
+  - name: RNA virus
+    parent: research
+    url: /research/rna-virus/
+    weight: 2
+  - name: RNA regulation
+    parent: research
+    url: /research/rna-regulation/
+    weight: 3
+  - name: PAR technology
+    parent: research
+    url: /research/par-technology/
+    weight: 4
   - name: People
     url: /people/
     weight: 30

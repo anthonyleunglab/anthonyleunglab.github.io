@@ -61,3 +61,44 @@ footer.container { padding-top: 1rem; padding-bottom: 1rem; }
   .navbar-brand img { height: 40px; }
   #nav-menu .nav-link { padding-left: 0.4rem; padding-right: 0.4rem; font-size: 15px; }
 }
+/* ==========================================================
+   Research topic pages (content/research/...)
+   ========================================================== */
+.research-page { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
+.research-header { text-align: center; margin-bottom: 3.5rem; }
+.research-header h1 { font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 700; line-height: 1.15; }
+.research-question { margin-top: 1rem; font-size: 1.1rem; }
+.research-page h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.25rem; }
+.research-text p { margin-bottom: 1rem; line-height: 1.7; }
+.research-text a, .research-ref a { text-decoration: underline; text-underline-offset: 2px; }
+.research-text + .research-ref { margin-top: 1rem; }
+.research-ref { font-size: 0.78rem; line-height: 1.5; margin-bottom: 0.5rem; opacity: 0.85; }
+.research-button { display: inline-block; margin-top: 1.25rem; padding: 0.8rem 1.6rem; background: #111; color: #fff !important; font-weight: 600; font-size: 0.9rem; text-decoration: none !important; }
+.research-button:hover { background: #333; }
+.dark .research-button { background: #f3f4f6; color: #111 !important; }
+.research-page img { width: 100%; height: auto; display: block; }
+.research-img-missing { border: 2px dashed #9ca3af; border-radius: 8px; padding: 3rem 1rem; text-align: center; color: #6b7280; font-size: 0.95rem; }
+
+/* Rows: text on one side, picture on the other */
+.research-rows { display: flex; flex-direction: column; gap: 5rem; }
+.research-row { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.research-text-left .research-row-img { order: 2; }            /* text left, picture right */
+.research-image-left .research-row-img { order: 0; }           /* picture left, text right */
+
+/* Overlay: big picture on the left, grey text card overlapping it on the right */
+.research-overlay { grid-template-columns: 7fr 5fr; gap: 0; }
+.research-overlay .research-row-body { background: #e5e7eb; color: #111; padding: 3rem; margin-left: -6rem; position: relative; z-index: 1; }
+.dark .research-overlay .research-row-body { background: #1f2937; color: #f3f4f6; }
+.dark .research-overlay .research-button { background: #f3f4f6; color: #111 !important; }
+
+/* Grid: two columns of cards (used on PAR technology) */
+.research-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem 3rem; }
+.research-card-img { margin-bottom: 1.5rem; }
+.research-button-wrap { text-align: center; }
+
+/* Phones and small tablets: stack everything */
+@media (max-width: 860px) {
+  .research-row, .research-overlay, .research-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .research-row-img { order: 0 !important; }
+  .research-overlay .research-row-body { margin-left: 0; padding: 2rem 1.5rem; }
+}
