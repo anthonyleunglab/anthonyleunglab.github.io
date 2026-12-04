@@ -107,7 +107,9 @@ footer.container { padding-top: 1rem; padding-bottom: 1rem; }
    Publications page (content/publications + data/publications.yaml)
    ========================================================== */
 .pubs-page { max-width: 900px; margin: 0 auto; padding: 0 1.25rem 3rem; }
-.pubs-banner { width: 100vw; margin-left: calc(50% - 50vw); margin-top: -2.5rem; height: clamp(220px, 32vw, 420px); background-size: cover; background-position: center; }
+.pubs-banner { width: 100vw; margin-left: calc(50% - 50vw); margin-top: -2.5rem; margin-bottom: 1rem; height: clamp(260px, 34vw, 460px); background-size: cover; background-position: center 80%;   /* 80% = show the lower part of the photo */ display: flex; align-items: center; justify-content: center; position: relative; }
+.pubs-banner::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.35); }   /* darkens the photo so the white heading is readable */
+.pubs-title-on-banner { position: relative; color: #ffffff !important; margin: 0 !important; padding: 0 1.5rem; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35); }
 .pubs-banner-missing { display: flex; align-items: center; justify-content: center; border: 2px dashed #9ca3af; color: #6b7280; height: 200px; width: auto; margin: 0; text-align: center; padding: 1rem; }
 .pubs-title { text-align: center; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; line-height: 1.15; margin: 3rem 0 2.5rem; }
 .pubs-year { font-size: 1.9rem; font-weight: 700; margin: 3rem 0 1.25rem; }
