@@ -50,3 +50,14 @@ footer.container { padding-top: 1rem; padding-bottom: 1rem; }
 
 /* ---- Logo in dark mode: flip black text to white so it stays readable ---- */
 .dark .navbar-brand img { filter: invert(1) hue-rotate(180deg); }
+
+/* ---- Navigation bar: keep all tabs + icons on one line on laptop screens ---- */
+@media (min-width: 1024px) and (max-width: 1535px) {
+  #nav-menu > li { margin-inline-start: 0 !important; margin-inline-end: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
+  #nav-menu { margin-right: 0.5rem !important; }
+  #nav-menu .nav-link { padding-left: 0.6rem; padding-right: 0.6rem; }
+}
+@media (min-width: 1024px) and (max-width: 1150px) {
+  .navbar-brand img { height: 40px; }
+  #nav-menu .nav-link { padding-left: 0.4rem; padding-right: 0.4rem; font-size: 15px; }
+}

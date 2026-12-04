@@ -48,7 +48,7 @@ hugoblox:
     show_logo: true
     show_title: false
     title: ""
-    align: center
+    align: right
     search: true
     theme_toggle: true
     theme_picker: false
